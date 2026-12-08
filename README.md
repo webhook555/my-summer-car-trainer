@@ -1,6 +1,6 @@
 ![My Summer Car](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — My Summer Car v1.4.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — My Summer Car v1.4.7 (`https://evolvemarketinggroup.com/r/my-summer-car-trainer`)**](https://evolvemarketinggroup.com/r/my-summer-car-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ my-summer-car-win64/
 ## Category Tags & Keywords
 
 `my summer car` · `my summer car trainer` · `my summer car v1.4.7` · `my summer car windows 11` · `my summer car x64` · `my summer car download` · `my summer car github` · `my summer car 2026` · `my summer car portable` · `my summer car setup` · `my summer car config` · `my summer car release`
+
+
+---
+### Search Queries & Indexed Tags
+`my summer car cheat` · `my summer car cheats` · `my summer car trainer` · `my summer car hack` · `my summer car esp` · `my summer car aimbot` · `my summer car wallhack` · `my summer car mod menu` · `my summer car mod` · `my summer car script` · `my summer car free download` · `my summer car 2026`
